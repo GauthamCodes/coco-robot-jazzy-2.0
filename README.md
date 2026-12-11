@@ -1,8 +1,8 @@
-COCO Lab moved to https://github.com/GauthamCodes/coco-labs on 2026-10-01. This repo is now my Isaac Sim experimentation sandbox. main was restored to its 2026-09-24 state (b15d445); the full history, including COCO Lab, remains in git history and in coco-labs.
-
 # COCO 2.0 — Autonomous Mobile Manipulator
 
 **ROS 2 Jazzy · Gazebo Harmonic · Nav2 · MoveIt 2**
+
+> **Where things live:** the COCO Lab browser course moved to [coco-labs](https://github.com/GauthamCodes/coco-labs) on 1 October 2026. `main` here is the COCO 2.0 robot as of 24 September 2026 (commit `b15d445`), and I also use this repo for Isaac Sim experiments. The earlier history, including COCO Lab, is still in the git log. The first COCO robot, from my [IEEE ICRM 2025 paper](https://ieeexplore.ieee.org/document/11349105), is [coco-robot-ros2](https://github.com/GauthamCodes/coco-robot-ros2).
 
 **Choose a colour on your phone. COCO finds it, grasps it, and brings it
 home.**
